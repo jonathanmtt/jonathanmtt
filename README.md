@@ -18,9 +18,6 @@
 |---|---|
 | [Kaique Nômade](https://kaiquenomade.com.br) | Online English course: sales page, student area and study tools (client project) |
 | [portfolio](https://github.com/jonathanmtt/portfolio) | My bilingual (EN/PT) portfolio site — plain HTML/CSS/JS on Cloudflare Pages |
-| [Ironside Auto Repair](https://github.com/jonathanmtt/portfolio/tree/main/demos/auto-repair) | Concept site for an auto repair shop: booking form, upfront-pricing story |
-| [BrightNest Home Cleaning](https://github.com/jonathanmtt/portfolio/tree/main/demos/cleaning) | Concept site for a cleaning company: instant quotes, fully bilingual |
-| [Fernway Landscaping](https://github.com/jonathanmtt/portfolio/tree/main/demos/landscaping) | Concept site for a landscaper: before/after slider, free estimates |
 
 ### How I work
 
